@@ -1,0 +1,39 @@
+
+
+.theFlexContainer{
+    display:flex;
+    flex-direction: column;
+    background-color: black;
+    height: 700px;
+    width: 640px;
+}
+
+.display{
+    display:flex;
+    height: 300px;
+    border: 10px solid green;
+    /* width: 640px; */
+    background-color:greenyellow;
+    justify-content: flex-end; /* right */
+    align-items: flex-end;
+
+}
+
+.belowDisplay{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:wrap;
+    height: 400px;
+    gap: 5px;
+    justify-content: center;
+    /* width: 640px; */
+}
+
+
+.operations{
+    background-color: greenyellow;
+    height: 40px;
+    width: 80px;
+    margin: 2px; 
+    color: black;
+}
